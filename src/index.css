@@ -1,0 +1,36 @@
+/* src/index.css */
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --blush: #f8e8ee;
+  --cream: #fff8f0;
+  --lavender: #eae4f2;
+  --beige: #f5f5dc;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--cream);
+  color: #4a4a4a;
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+.font-playfair {
+  font-family: "Playfair Display", serif;
+}
+
+.glass {
+  background: rgba(255, 248, 240, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(248, 232, 238, 0.5);
+}
